@@ -1,0 +1,15 @@
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.csproj.AssemblyReference.cache
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\MainWindow.g.cs
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\App.g.cs
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev_MarkupCompile.cache
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev_MarkupCompile.lref
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\bin\Debug\zad2.koscheev.exe.config
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\bin\Debug\zad2.koscheev.exe
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\bin\Debug\zad2.koscheev.pdb
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\MainWindow.baml
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.g.resources
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.Properties.Resources.resources
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.csproj.GenerateResource.cache
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.csproj.CoreCompileInputs.cache
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.exe
+C:\Users\305-1\Desktop\up_koscheev\2 prakt\zad2.koscheev\obj\Debug\zad2.koscheev.pdb
